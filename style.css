@@ -58,6 +58,8 @@ figure{margin:0}
 .snd{position:absolute;right:14px;top:14px;padding:6px 14px 6px 34px;font:700 16px Alegreya,serif;color:#fff;background:#0d0608c4;border:2px solid #fff;cursor:pointer}
 .snd::before{content:"";position:absolute;left:11px;top:50%;width:14px;height:14px;transform:translateY(-50%);background:#fff;clip-path:polygon(0 32%,32% 32%,70% 0,70% 100%,32% 68%,0 68%)}
 .snd[aria-pressed=true]{background:#e0162b}
+.full{position:absolute;left:14px;top:14px;z-index:1;padding:6px 14px;font:700 16px Alegreya,serif;color:#fff;background:#0d0608c4;border:2px solid #fff;text-decoration:none}
+.full:hover{background:#e0162b}
 .belt,.strip{position:relative;z-index:2;display:flex;overflow:hidden}
 .run{display:flex;flex:none;animation:run 38s linear infinite}
 .back .run{animation-direction:reverse;animation-duration:46s}
