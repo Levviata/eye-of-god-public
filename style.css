@@ -2,6 +2,9 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.55 Alegreya,Georgia,serif;font-variant-numeric:lining-nums;overflow-x:hidden}
+/* the sheet of papyrus everything is painted on, as on the mod's title screen; the picture is mirrored so that it repeats without a seam */
+body{position:relative}
+body::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;background:url(img/papyrus.webp) 50% 0/max(100%,1200px) auto}
 img{display:block;max-width:100%}
 header{position:relative;overflow:hidden;background:var(--night);aspect-ratio:16/9;max-height:92vh;width:100%}
 .scene,.scene img{position:absolute;inset:0;width:100%;height:100%}
