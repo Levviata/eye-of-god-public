@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://levviata.github.io/eye-of-god-public/sitemap.xml
