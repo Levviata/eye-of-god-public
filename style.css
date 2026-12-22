@@ -9,7 +9,7 @@ img{display:block;max-width:100%}
 header{position:relative;overflow:hidden;background:var(--night);height:clamp(300px,46vw,62vh);width:100%}
 .scene,.scene img{position:absolute;inset:0;width:100%;height:100%}
 .scene img{object-fit:cover;object-position:50% 100%;transition:transform .25s ease-out}
-h1{position:absolute;margin:0;left:50%;top:11.5%;width:min(45.5%,820px);transform:translateX(-50%)}
+h1{position:absolute;margin:0;left:50%;top:3%;width:min(34%,820px);transform:translateX(-50%)}
 h1 img{width:100%;height:auto}
 .frieze{height:26px;border-block:2px solid var(--line);background:repeating-linear-gradient(90deg,#48699a 0 18px,var(--line) 18px 20px,#ded2ba 20px 38px,var(--line) 38px 40px,#99432e 40px 58px,var(--line) 58px 60px,#ded2ba 60px 78px,var(--line) 78px 80px,#52856a 80px 98px,var(--line) 98px 100px,#ded2ba 100px 118px,var(--line) 118px 120px)}
 main{max-width:1080px;margin:auto;padding:0 20px 56px}
