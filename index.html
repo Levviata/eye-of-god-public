@@ -16,7 +16,7 @@
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=UnifrakturMaguntia&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -30,26 +30,40 @@
   <h1><img src="img/title.webp" alt="Eye of God" width="873" height="220"></h1>
 </header>
 
+<div class="strip" aria-hidden="true"><div class="run"><span>Authority</span><span>Power</span><span>Body</span><span>Memory</span><span>Time</span><span>Ether</span><span>Darkness</span><span>Light</span><span>Truth</span><span>Fantasy</span><span>Destruction</span><span>Creation</span></div><div class="run"><span>Authority</span><span>Power</span><span>Body</span><span>Memory</span><span>Time</span><span>Ether</span><span>Darkness</span><span>Light</span><span>Truth</span><span>Fantasy</span><span>Destruction</span><span>Creation</span></div></div>
+<section class="wall" id="screenshots" aria-label="Screenshots and videos">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <figure class="tile reel"><video src="video/reel.mp4?v=1" poster="video/reel.webp?v=1" width="1280" height="720" muted loop playsinline preload="auto" aria-label="Fast cuts of the mod's fights, explosions and worlds"></video>
+    <div class="over"><p class="big">A dark occult Minecraft mod about becoming a god, and what it costs you.</p><a class="button" href="https://www.curseforge.com/minecraft/mc-mods/eye-of-god">Download on CurseForge</a></div>
+    <button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  <div class="row">
+    <figure class="tile" style="--g:2.4"><video src="video/chain.mp4?v=1" poster="video/chain.webp?v=1" width="1280" height="720" muted loop playsinline preload="none" aria-label="A dark slash hits a field of crimson crosses, which go off one after the other in red and violet lightning"></video><figcaption>Corrupted Excalibur</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  </div>
+  <div class="row">
+    <figure class="tile" style="--g:1.9"><video src="video/mutate.mp4?v=1" poster="video/mutate.webp?v=1" width="1280" height="720" muted loop playsinline preload="none" aria-label="A crowd of mobs mutating, bursting into crimson rain and coming down as crosses"></video><figcaption>Crimson crosses</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+    <figure class="tile" style="--g:1.4"><video src="video/death.mp4?v=2" poster="video/death.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="Death changing shape and attacking during the fight"></video><figcaption>Fighting Death</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  </div>
+  <div class="row">
+    <figure class="tile" style="--g:1.4"><video src="video/core.mp4?v=1" poster="video/core.webp?v=1" width="1280" height="720" muted loop playsinline preload="none" aria-label="A small collapsed star turning into a spiked black liquid and leaping at the player"></video><figcaption>Death's Core</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+    <figure class="tile" style="--g:1.9"><video src="video/knight.mp4?v=2" poster="video/knight.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="The Black Knight falling apart in a red light"></video><figcaption>The Black Knight dying</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  </div>
+  <div class="row">
+    <figure class="tile" style="--g:1.78"><video src="video/wyrd.mp4?v=2" poster="video/wyrd.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="Two players fighting on a platform among glowing webs"></video><figcaption>The Wyrd's duel</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+    <figure class="tile" style="--g:1.78"><video src="video/excalibur.mp4?v=3" poster="video/excalibur.webp?v=3" width="1280" height="720" muted loop playsinline preload="none" aria-label="Fighting vindicators in the temple with Excalibur"></video><figcaption>Fighting with Excalibur</figcaption></figure>
+    <figure class="tile" style="--g:1.78"><video src="video/serum.mp4?v=2" poster="video/serum.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="A player injected with the serum bursting into green goop"></video><figcaption>Destabilizing Serum</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  </div>
+  <div class="row">
+    <figure class="tile" style="--g:1.78"><video src="video/antimaterial.mp4?v=2" poster="video/antimaterial.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="Walking to a village in a world with inverted colors"></video><figcaption>The anti-material world</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+    <figure class="tile" style="--g:1.78"><video src="video/ruin.mp4?v=2" poster="video/ruin.webp?v=2" width="1280" height="720" muted loop playsinline preload="none" aria-label="A Portal of Ruin digging a square hole in the ground"></video><figcaption>Portal of Ruin</figcaption><button class="snd" type="button" aria-pressed="false">Sound</button></figure>
+  </div>
+  <div class="belt "><div class="run"><figure><a href="img/shot-chain.webp"><img src="img/shot-chain.webp" alt="Red and violet lightning bursting out of a field of crosses" loading="lazy"></a><figcaption>The crosses going off</figcaption></figure><figure><a href="img/shot-wyrd.webp"><img src="img/shot-wyrd.webp" alt="A player surrounded by glowing spider webs of every color" loading="lazy"></a><figcaption>The Wyrd</figcaption></figure><figure><a href="img/shot-moths.webp"><img src="img/shot-moths.webp" alt="Three green moths with roses, daisies and leaves growing on their backs" loading="lazy"></a><figcaption>Moths of the Wyrd</figcaption></figure><figure><a href="img/shot-core.webp?v=2"><img src="img/shot-core.webp?v=2" alt="A small collapsed star with a violet ring, bending the temple behind it" loading="lazy"></a><figcaption>Death's Core</figcaption></figure><figure><a href="img/shot-spear.webp"><img src="img/shot-spear.webp" alt="A player with a red halo holding a long red two-pronged spear" loading="lazy"></a><figcaption>Spear of Longinus</figcaption></figure><figure><a href="img/shot-crosses.webp"><img src="img/shot-crosses.webp" alt="Tall crooked crimson crosses standing in a ruined court" loading="lazy"></a><figcaption>Crimson crosses</figcaption></figure></div><div class="run" aria-hidden="true"><figure><a href="img/shot-chain.webp" tabindex="-1"><img src="img/shot-chain.webp" alt="" loading="lazy"></a><figcaption>The crosses going off</figcaption></figure><figure><a href="img/shot-wyrd.webp" tabindex="-1"><img src="img/shot-wyrd.webp" alt="" loading="lazy"></a><figcaption>The Wyrd</figcaption></figure><figure><a href="img/shot-moths.webp" tabindex="-1"><img src="img/shot-moths.webp" alt="" loading="lazy"></a><figcaption>Moths of the Wyrd</figcaption></figure><figure><a href="img/shot-core.webp?v=2" tabindex="-1"><img src="img/shot-core.webp?v=2" alt="" loading="lazy"></a><figcaption>Death's Core</figcaption></figure><figure><a href="img/shot-spear.webp" tabindex="-1"><img src="img/shot-spear.webp" alt="" loading="lazy"></a><figcaption>Spear of Longinus</figcaption></figure><figure><a href="img/shot-crosses.webp" tabindex="-1"><img src="img/shot-crosses.webp" alt="" loading="lazy"></a><figcaption>Crimson crosses</figcaption></figure></div></div>
+  <div class="belt back"><div class="run"><figure><a href="img/shot-throne.webp"><img src="img/shot-throne.webp" alt="The black throne in the middle of the temple, with an eye floating over it" loading="lazy"></a><figcaption>The throne of the Eye of God</figcaption></figure><figure><a href="img/shot-temple.webp"><img src="img/shot-temple.webp" alt="The temple from above: twelve thrones in a circle around a black throne" loading="lazy"></a><figcaption>The temple and its twelve thrones</figcaption></figure><figure><a href="img/shot-excalibur.webp"><img src="img/shot-excalibur.webp" alt="A player with a red halo holding Excalibur in the temple" loading="lazy"></a><figcaption>Excalibur</figcaption></figure><figure><a href="img/shot-sword.webp"><img src="img/shot-sword.webp" alt="The new 3D model of Excalibur, engraved blade and dragons on the guard" loading="lazy"></a><figcaption>Excalibur's new 3D model</figcaption></figure><figure><a href="img/shot-stone.webp"><img src="img/shot-stone.webp" alt="The Philosopher's Stone answering typed requests" loading="lazy"></a><figcaption>The Philosopher's Stone</figcaption></figure><figure><a href="img/shot-book1.webp"><img src="img/shot-book1.webp" alt="The black cover of the book, with a winged skull" loading="lazy"></a><figcaption>The Hierarchy of the Emperor</figcaption></figure><figure><a href="img/shot-book2.webp"><img src="img/shot-book2.webp" alt="The same book open at its title page" loading="lazy"></a><figcaption>The books open in 3D</figcaption></figure><figure><a href="img/shot-book3.webp"><img src="img/shot-book3.webp" alt="The black cover of the other book, with a yellow figure with snakes for legs" loading="lazy"></a><figcaption>The Shadows</figcaption></figure><figure><a href="img/shot-pocket.webp"><img src="img/shot-pocket.webp" alt="The inventory with the purple pocket open" loading="lazy"></a><figcaption>The pocket in the inventory</figcaption></figure></div><div class="run" aria-hidden="true"><figure><a href="img/shot-throne.webp" tabindex="-1"><img src="img/shot-throne.webp" alt="" loading="lazy"></a><figcaption>The throne of the Eye of God</figcaption></figure><figure><a href="img/shot-temple.webp" tabindex="-1"><img src="img/shot-temple.webp" alt="" loading="lazy"></a><figcaption>The temple and its twelve thrones</figcaption></figure><figure><a href="img/shot-excalibur.webp" tabindex="-1"><img src="img/shot-excalibur.webp" alt="" loading="lazy"></a><figcaption>Excalibur</figcaption></figure><figure><a href="img/shot-sword.webp" tabindex="-1"><img src="img/shot-sword.webp" alt="" loading="lazy"></a><figcaption>Excalibur's new 3D model</figcaption></figure><figure><a href="img/shot-stone.webp" tabindex="-1"><img src="img/shot-stone.webp" alt="" loading="lazy"></a><figcaption>The Philosopher's Stone</figcaption></figure><figure><a href="img/shot-book1.webp" tabindex="-1"><img src="img/shot-book1.webp" alt="" loading="lazy"></a><figcaption>The Hierarchy of the Emperor</figcaption></figure><figure><a href="img/shot-book2.webp" tabindex="-1"><img src="img/shot-book2.webp" alt="" loading="lazy"></a><figcaption>The books open in 3D</figcaption></figure><figure><a href="img/shot-book3.webp" tabindex="-1"><img src="img/shot-book3.webp" alt="" loading="lazy"></a><figcaption>The Shadows</figcaption></figure><figure><a href="img/shot-pocket.webp" tabindex="-1"><img src="img/shot-pocket.webp" alt="" loading="lazy"></a><figcaption>The pocket in the inventory</figcaption></figure></div></div>
+</section>
+<div class="strip" aria-hidden="true"><div class="run"><span>Authority</span><span>Power</span><span>Body</span><span>Memory</span><span>Time</span><span>Ether</span><span>Darkness</span><span>Light</span><span>Truth</span><span>Fantasy</span><span>Destruction</span><span>Creation</span></div><div class="run"><span>Authority</span><span>Power</span><span>Body</span><span>Memory</span><span>Time</span><span>Ether</span><span>Darkness</span><span>Light</span><span>Truth</span><span>Fantasy</span><span>Destruction</span><span>Creation</span></div></div>
+
 <main>
 <section class="lead">
-  <p class="big">A dark occult Minecraft mod about becoming a god, and what it costs you.</p>
   <p>For Minecraft 1.12.2 with Cleanroom. Made by Levviata.</p>
-  <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/eye-of-god">Download on CurseForge</a>
-</section>
-
-<section id="screenshots">
-  <h2>Screenshots and videos</h2>
-  <div class="shots">
-    <figure class="wide"><a href="img/shot-temple.webp"><img src="img/shot-temple.webp" alt="The temple from above: twelve thrones in a circle around a black throne" width="1800" height="964" loading="lazy"></a><figcaption>The temple and its twelve thrones</figcaption></figure>
-    <figure><a href="img/shot-throne.webp"><img src="img/shot-throne.webp" alt="The black throne in the middle of the temple, with an eye floating over it" width="1600" height="860" loading="lazy"></a><figcaption>The throne of the Eye of God</figcaption></figure>
-    <figure><a href="img/shot-excalibur.webp"><img src="img/shot-excalibur.webp" alt="A player with a red halo holding Excalibur in the temple" width="1600" height="848" loading="lazy"></a><figcaption>Excalibur</figcaption></figure>
-    <figure class="wide"><video src="video/excalibur.mp4?v=3" poster="video/excalibur.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Fighting vindicators in the temple with Excalibur"></video><figcaption>Fighting with Excalibur</figcaption></figure>
-  </div>
-  <div class="shots three">
-    <figure><a href="img/shot-book1.webp"><img src="img/shot-book1.webp" alt="The black cover of the book, with a winged skull" width="1200" height="797" loading="lazy"></a><figcaption>The Hierarchy of the Emperor</figcaption></figure>
-    <figure><a href="img/shot-book2.webp"><img src="img/shot-book2.webp" alt="The same book open at its title page" width="1200" height="797" loading="lazy"></a><figcaption>The books open in 3D</figcaption></figure>
-    <figure><a href="img/shot-book3.webp"><img src="img/shot-book3.webp" alt="The black cover of the other book, with a yellow figure with snakes for legs" width="1200" height="797" loading="lazy"></a><figcaption>The Shadows</figcaption></figure>
-  </div>
 </section>
 
 <section id="install">
@@ -85,19 +99,6 @@
         <li>The Philosopher's Stone, type what you want and it gives it to you</li>
         <li>Two 3D books with the lore, read them!</li>
       </ul>
-      <div class="shots">
-    <figure class="wide"><a href="img/shot-wyrd.webp"><img src="img/shot-wyrd.webp" alt="A player surrounded by glowing spider webs of every color" width="1600" height="861" loading="lazy"></a><figcaption>The Wyrd</figcaption></figure>
-    <figure class="wide"><a href="img/shot-moths.webp"><img src="img/shot-moths.webp" alt="Three green moths with roses, daisies and leaves growing on their backs" width="1600" height="750" loading="lazy"></a><figcaption>Moths of the Wyrd</figcaption></figure>
-    <figure><video src="video/wyrd.mp4?v=2" poster="video/wyrd.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Two players fighting on a platform among glowing webs"></video><figcaption>The Wyrd's duel</figcaption></figure>
-    <figure><video src="video/antimaterial.mp4?v=2" poster="video/antimaterial.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Walking to a village in a world with inverted colors"></video><figcaption>The anti-material world</figcaption></figure>
-    <figure class="wide"><video src="video/death.mp4?v=2" poster="video/death.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Death changing shape and attacking during the fight"></video><figcaption>Fighting Death</figcaption></figure>
-    <figure><video src="video/knight.mp4?v=2" poster="video/knight.webp" width="1280" height="720" controls playsinline preload="none" aria-label="The Black Knight falling apart in a red light"></video><figcaption>The Black Knight dying</figcaption></figure>
-    <figure><a href="img/shot-core.webp"><img src="img/shot-core.webp" alt="A black ball with a white glow lying in the Nether" width="760" height="475" loading="lazy"></a><figcaption>Death's Core</figcaption></figure>
-    <figure><video src="video/ruin.mp4?v=2" poster="video/ruin.webp" width="1280" height="720" controls playsinline preload="none" aria-label="A Portal of Ruin digging a square hole in the ground"></video><figcaption>Portal of Ruin</figcaption></figure>
-    <figure><video src="video/serum.mp4?v=2" poster="video/serum.webp" width="1280" height="720" controls playsinline preload="none" aria-label="A player injected with the serum bursting into green goop"></video><figcaption>Destabilizing Serum</figcaption></figure>
-    <figure><a href="img/shot-spear.webp"><img src="img/shot-spear.webp" alt="A player with a red halo holding a long red two-pronged spear" width="1600" height="1006" loading="lazy"></a><figcaption>Spear of Longinus</figcaption></figure>
-    <figure><a href="img/shot-stone.webp"><img src="img/shot-stone.webp" alt="The Philosopher's Stone answering typed requests" width="900" height="628" loading="lazy"></a><figcaption>The Philosopher's Stone</figcaption></figure>
-      </div>
       <p>It can be played alone, but it's better on a server with friends you don't mind betraying.</p>
     </div>
   </details>
@@ -155,10 +156,6 @@
         <li>HUD texts overlapping</li>
       </ul></div>
   </div>
-  <div class="shots uneven">
-    <figure><a href="img/shot-sword.webp"><img src="img/shot-sword.webp" alt="The new 3D model of Excalibur, engraved blade and dragons on the guard" width="1280" height="300" loading="lazy"></a><figcaption>Excalibur's new 3D model</figcaption></figure>
-    <figure><a href="img/shot-pocket.webp"><img src="img/shot-pocket.webp" alt="The inventory with the purple pocket open" width="520" height="493" loading="lazy"></a><figcaption>The pocket in the inventory</figcaption></figure>
-  </div>
   <h3>0.8.0-alpha</h3>
   <p>First alpha.</p>
 </section>
@@ -171,6 +168,8 @@
   <p>In the picture, the lance follows <a href="https://skfb.ly/oUTNw">Evangelion The Spear of Longinus</a> by Miopass and the knight's sword follows <a href="https://skfb.ly/pINCI">Devil May Cry 2 - Rebellion Sword Restoration</a> by brandon_grey, both <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and redrawn as flat silhouettes. Hieroglyphs from <a href="https://github.com/notofonts/egyptian-hieroglyphs">Noto Sans Egyptian Hieroglyphs</a>, title in UnifrakturMaguntia and UnifrakturCook, all under the SIL Open Font License.</p>
   <p>The flowers on the moths are cut out of photos by <a href="https://www.flickr.com/photos/brinzei/8032328803/">Paul Chiorean</a>, <a href="https://www.flickr.com/photos/timothyfenn/19440805164/">Timothy Fenn</a>, <a href="https://www.flickr.com/photos/neychurluvr/3661675690/">{ pranav }</a> and <a href="https://www.flickr.com/photos/araswami/2520369272/">Swaminathan</a>, all <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. White daisies and leaves from <a href="https://ambientcg.com/">ambientCG</a>, CC0.</p>
 </footer>
-<script src="script.js"></script>
+<div class="dock"><button id="music" type="button" aria-pressed="true">Music on</button><button id="still" type="button" aria-pressed="false">Stop moving</button></div>
+<audio id="temple" src="audio/temple.m4a" loop preload="none"></audio>
+<script src="script.js?v=2"></script>
 </body>
 </html>
