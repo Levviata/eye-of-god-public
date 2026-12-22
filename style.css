@@ -6,10 +6,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.55 Alegre
 body{position:relative}
 body::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;background:url(img/papyrus.webp) 50% 0/max(100%,1200px) auto}
 img{display:block;max-width:100%}
-header{position:relative;overflow:hidden;background:var(--night);height:clamp(300px,46vw,62vh);width:100%}
+header{position:relative;overflow:hidden;background:var(--night);height:min(56.25vw,90vh);width:100%}
 .scene,.scene img{position:absolute;inset:0;width:100%;height:100%}
 .scene img{object-fit:cover;object-position:50% 100%;transition:transform .25s ease-out}
-h1{position:absolute;margin:0;left:50%;top:3%;width:min(34%,820px);transform:translateX(-50%)}
+h1{position:absolute;margin:0;left:50%;top:11.5%;width:min(45.5%,80vh);transform:translateX(-50%)}
 h1 img{width:100%;height:auto}
 .frieze{height:26px;border-block:2px solid var(--line);background:repeating-linear-gradient(90deg,#48699a 0 18px,var(--line) 18px 20px,#ded2ba 20px 38px,var(--line) 38px 40px,#99432e 40px 58px,var(--line) 58px 60px,#ded2ba 60px 78px,var(--line) 78px 80px,#52856a 80px 98px,var(--line) 98px 100px,#ded2ba 100px 118px,var(--line) 118px 120px)}
 main{max-width:1080px;margin:auto;padding:0 20px 56px}
@@ -34,7 +34,7 @@ table{width:100%;border-collapse:collapse;line-height:1.35}
 th,td{text-align:left;vertical-align:middle;padding:8px 10px;border-bottom:1px solid #b7a582}
 thead th{border-bottom:2px solid var(--line)}
 tbody th{white-space:nowrap}
-tbody th img{width:60px;height:81px;max-width:none;display:inline-block;vertical-align:middle;margin-right:8px}
+tbody th img{width:66px;height:110px;max-width:none;display:inline-block;vertical-align:middle;margin-right:8px}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:18px}
 figure{margin:0}
 /* the wall: every video running at once, the wildest first */
@@ -81,8 +81,8 @@ figure{margin:0}
 .item{display:inline-block;vertical-align:middle;margin-right:6px;image-rendering:pixelated}
 footer{max-width:1080px;margin:auto;padding:28px 20px 40px;font-size:16px}
 @media(max-width:760px){
-  header{height:clamp(240px,62vw,420px)}
-  h1{width:86%;top:9%}
+  header{height:56.25vw}
+  h1{width:52%;top:11%}
   .row{flex-direction:column}
   .row .tile,.row:first-of-type .tile{flex:none;height:auto;aspect-ratio:16/9}
   .reel{aspect-ratio:auto;height:78vh}
