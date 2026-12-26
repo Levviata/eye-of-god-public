@@ -14,8 +14,10 @@ h1 img{width:100%;height:auto}
 .frieze{height:26px;border-block:2px solid var(--line);background:repeating-linear-gradient(90deg,#48699a 0 18px,var(--line) 18px 20px,#ded2ba 20px 38px,var(--line) 38px 40px,#99432e 40px 58px,var(--line) 58px 60px,#ded2ba 60px 78px,var(--line) 78px 80px,#52856a 80px 98px,var(--line) 98px 100px,#ded2ba 100px 118px,var(--line) 118px 120px)}
 main{max-width:1080px;margin:auto;padding:0 20px 56px}
 section{padding-top:48px}
-.lead{text-align:center}
-.lead p{margin:0 auto 10px}
+.lead{text-align:center;padding:52px 20px 56px}
+.lead p{margin:0 auto 18px;max-width:30em;font-size:clamp(24px,2.7vw,34px);line-height:1.35;text-wrap:balance}
+.lead strong{font:400 clamp(38px,5vw,60px)/1.1 UnifrakturMaguntia,Alegreya,serif;color:var(--red)}
+.lead p:last-child{margin-bottom:0;font-size:19px}
 .big{font-size:clamp(26px,4vw,40px);line-height:1.2;font-weight:700;max-width:22em}
 h2{font:400 clamp(34px,5vw,48px)/1.1 UnifrakturMaguntia,Alegreya,serif;color:var(--red);margin:0 0 16px}
 h3{font-size:24px;line-height:1.2;margin:26px 0 8px}
